@@ -46,7 +46,9 @@ def test_cached_properties():
 
     instance = TestSlotted()
 
-    assert instance.time == instance.time
+    first_time = instance.time
+    second_time = instance.time
+    assert first_time == second_time
     assert not hasattr(instance, '__dict__')
 
 
